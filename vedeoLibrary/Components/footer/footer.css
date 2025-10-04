@@ -1,0 +1,9 @@
+.footer-container{
+    display: flex;
+    background-color: gray;
+    height: 50px;
+    color: white;
+    align-items: center;
+    padding: 5px;
+    justify-content: space-between;
+}

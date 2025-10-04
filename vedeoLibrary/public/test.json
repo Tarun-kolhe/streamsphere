@@ -1,0 +1,666 @@
+{
+    "defaultTabKey": "ALL",
+    "selectionsPricesOrderedTemplates": [],
+    "markets": [
+        {
+            "key": "MAIN",
+            "label": "MAIN",
+            "lang_identifier": "M_DAR_MAIN",
+            "order": [
+                "WINNER2",
+                "HANDICAP2",
+                "TOTALS-OU",
+                "WINNER2D",
+                "CORRECT-GEN",
+                "HANDICAP2D",
+                "TOTALS-OU-1",
+                "TOTALS-OU-2",
+                "PARITY-OE",
+                "WINNER2D-E",
+                "TOTALS-OU"
+            ],
+            "rules": [
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "ST"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "HANDICAP2D",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "HANDICAP2",
+                        "TOTALS-OU"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2",
+                        "WINNER2D-E"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "TRB"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "HANDICAP2D",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "3DART"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "HANDICAP2D",
+                        "PARITY-OE"
+                    ]
+                }
+            ],
+            "template": {}
+        },
+        {
+            "key": "LEG",
+            "label": "LEG",
+            "lang_identifier": "M_DAR_LEG",
+            "order": [
+                "WINNER2",
+                "WHOSCORES2-G-1B",
+                "WHOSCORES2-G-2B",
+                "WHOSCORES2-G-12B",
+                "CORRECT-A-Y",
+                "TOTALS-B",
+                "WINNER2D-LEAD-MAX",
+                "TOTALS-OU"
+            ],
+            "rules": [
+                {
+                    "period": [
+                        "CUSTOM"
+                    ],
+                    "scoreType": [
+                        "PT"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "CORRECT-A-Y",
+                        "TOTALS-B",
+                        "WINNER2D-LEAD-MAX"
+                    ]
+                },
+                {
+                    "period": [
+                        "CUSTOM"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WHOSCORES2-G-1B",
+                        "WHOSCORES2-G-2B",
+                        "WHOSCORES2-G-12B"
+                    ]
+                },
+                {
+                    "type": [
+                        "SCORETYPE-E"
+                    ]
+                },
+                {
+                    "period": [
+                        "CUSTOM"
+                    ],
+                    "scoreType": [
+                        "DART"
+                    ],
+                    "type": [
+                        "TOTALS-OU"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "ST"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "HANDICAP2D",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "HANDICAP2",
+                        "TOTALS-OU"
+                    ]
+                },
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2",
+                        "WINNER2D-E"
+                    ]
+                }
+            ],
+            "template": {}
+        },
+        {
+            "key": "SET",
+            "label": "SET",
+            "lang_identifier": "M_DAR_SET",
+            "order": [
+                "WINNER2",
+                "HANDICAP2",
+                "TOTALS-OU",
+                "TOTALS-OU-1",
+                "TOTALS-OU-2",
+                "CORRECT-GEN",
+                "WINNER2D-REST",
+                "PARITY-OE",
+                "TOTALS-OUE-1"
+            ],
+            "rules": [
+                {
+                    "period": [
+                        "FLGM"
+                    ],
+                    "scoreType": [
+                        "ST"
+                    ],
+                    "type": [
+                        "HANDICAP2"
+                    ]
+                },
+                {
+                    "period": [
+                        "1SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "1SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "2SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "2SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "3SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "3SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "4SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "4SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "5SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "5SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "6SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "6SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "7SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "7SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "8SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "8SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "9SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "9SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "10SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "10SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "11SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "11SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "12SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "12SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                },
+                {
+                    "period": [
+                        "13SET"
+                    ],
+                    "scoreType": [
+                        "LEG"
+                    ],
+                    "type": [
+                        "WINNER2",
+                        "HANDICAP2",
+                        "TOTALS-OU",
+                        "CORRECT-GEN",
+                        "WINNER2D-REST",
+                        "PARITY-OE"
+                    ]
+                },
+                {
+                    "period": [
+                        "13SET"
+                    ],
+                    "scoreType": [
+                        "180"
+                    ],
+                    "type": [
+                        "WINNER2D",
+                        "TOTALS-OU",
+                        "TOTALS-OU-1",
+                        "TOTALS-OU-2"
+                    ]
+                }
+            ],
+            "template": {}
+        },
+        {
+            "key": "ALL",
+            "label": "ALL",
+            "lang_identifier": "M_DAR_ALL",
+            "order": [
+                "WINNER2D",
+                "WINNER2",
+                "HANDICAP2",
+                "CORRECT-A-Y",
+                "SCORETYPE-E",
+                "WHOSCORES2-G-12B",
+                "TOTALS-OU",
+                "WHOSCORES2-G-1B",
+                "WHOSCORES2-G-2B",
+                "TOTALS-OU-1",
+                "TOTALS-OU-2",
+                "CORRECT-GEN",
+                "HANDICAP2D",
+                "WINNER2D-E",
+                "PARITY-OE",
+                "WINNER2D-REST",
+                "WINNER2D-LEAD-MAX",
+                "TOTALS-B"
+            ],
+            "rules": [],
+            "template": {}
+        },
+        {
+            "key": "MY BETS",
+            "label": "MY BETS",
+            "lang_identifier": "MY_BETS_TAB",
+            "template": {},
+            "rules": [],
+            "order": {}
+        }
+    ]
+}

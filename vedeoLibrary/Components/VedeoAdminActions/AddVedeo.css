@@ -1,0 +1,42 @@
+
+.form-container{
+    color: white;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+.user-input{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+.form-section{
+    color: white;
+    display: flex;
+   gap: 10px;
+   margin-top: 10px;
+}
+.errorlabel{
+    color: rgb(102, 5, 5);
+    display: block;
+}
+
+.preview-cont {
+    color: white;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 20px;
+    align-items: start;
+    border-radius: 4px;
+}
+.preview-data{
+    display: flex;
+}
